@@ -1,0 +1,8 @@
+Welcome to the Playstation-5 wiki!
+Five home video game consoles, two handheld devices, a media center, a smartphone, an internet service, and a number of periodicals makes up Play Station. Sony Interactive Entertainment, a division of Sony ,is responsible for creating the PlayStation brand. The original PlayStation console released in Japan in December 1994 and internationally the following year.
+
+PS5 logo
+Sony Interactive Entertainment created the PlayStation 5 (PS5), a home video gaming console. It unveiled as the PS4's replacement in April 2019, released in Australia, Japan, New Zealand, North America, and South Korea on November 12, 2020, and went on sale globally the following week. The PS5 and Microsoft's Xbox Series, introduced in same month, are both members of the ninth generation of game consoles. An optical disc drive that plays Ultra HD Blu-ray discs also included of the base model[.](https://www.playstation.com/en-in/ps5/) Since the Digital Edition is a less expensive option for merely downloading games, it lacks this drive. The two variations went on sale at the same time.
+
+The primary hardware components of the PlayStation 5, solid-state drive designed for high-speed data streaming enables notable improvements in storage performance. An AMD GPU capable of displaying content in 4K resolution at up to 120 frames per second, hardware-accelerated ray tracing for realistic lighting and reflections, and the Tempest Engine for hardware-accelerated 3D audio effects.
+![Ps5](http://jaick.ezyro.com/wp-content/uploads/2023/09/Buy_PlayStation_5___PlayStation-removebg-preview.png)
